@@ -6,7 +6,7 @@ from aiogram.types import FSInputFile
 import asyncio
 import os
 
-TOKEN = "8294071790:AAGMiljgKz1pDrjNJhUXiEtpfhzv7YvwbrU"        
+TOKEN =os.getenv("BOT_TOKEN")      
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
