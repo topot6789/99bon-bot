@@ -223,7 +223,7 @@ async def refer_earn(call: types.CallbackQuery):
         "📈 Mas maraming invites = mas malaking kita!\n\n"
         "📲 I-share na ang iyong referral link at magsimulang kumita! 💰\n\n"
         "📢 Para sa updates at promos, sumali sa official Telegram channel:\n"
-        "t.me/VIP99BONCHANNEL\n\n"
+        "t.me/Official_99BON\n\n"
         "✨ All in One. All in 99BON."
     )
     kb = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="Back", callback_data="bonus")]])
@@ -358,7 +358,7 @@ async def how_to_withdraw(call: types.CallbackQuery):
         "• ❌ Huwag ilagay ang phone number bilang Full name, dahil magkaka-issue kayo sa withdrawal.\n"
         "• ✔️ Ang OTP ay valid lang for a few minutes — i-enter agad bago mag-expire.\n\n"
         "📢 Sumali sa Telegram para sa promos/updates:\n"
-        "👉 t.me/VIP99BONCHANNEL\n\n"
+        "👉 t.me/Official_99BON\n\n"
         "✨ All in One. All in 99BON. ✨"
     )
 
@@ -440,7 +440,7 @@ async def how_to_deposit(call: types.CallbackQuery):
         "9. Hintayin ang \"Payment Successful\" na prompt.\n"
         "10. Tap \"Done\" - automatic na mag-u-update ang balance mo.\n\n"
         "📢 Huwag kalimutang sumali sa official Telegram channel para sa promos at updates:\n"
-        "👉 t.me/VIP99BONCHANNEL\n\n"
+        "👉 t.me/Official_99BON\n\n"
         "✨ All in One. All in 99BON!"
     )
 
